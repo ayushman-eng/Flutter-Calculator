@@ -1,0 +1,42 @@
+void welcome(){
+  print("welcome to the dart");
+
+}
+void main(){
+  welcome;
+
+}
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'My First App',
+      home: Scaffold(
+        appBar: AppBar(
+          title: const Text('My First Flutter App'),
+          backgroundColor: Colors.blue,
+        ),
+        body: const Center(
+          child: Text(
+            'Hello, World!',
+            style: TextStyle(
+              fontSize: 28,
+              fontWeight: FontWeight.bold,
+              color: Colors.blue,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
